@@ -1,0 +1,13 @@
+{
+  "name": "comparify-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Quick-commerce scraper test script",
+  "main": "test.js",
+  "scripts": {
+    "start": "node test.js"
+  },
+  "dependencies": {
+    "puppeteer": "25.4.0"
+  }
+}
