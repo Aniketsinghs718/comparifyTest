@@ -30,7 +30,12 @@ async function scrapeBlinkit({ query, latitude, longitude }) {
     await page.keyboard.type(query);
     await page.keyboard.press('Enter');
 
+<<<<<<< HEAD
 await new Promise(resolve => setTimeout(resolve, 2000));
+=======
+    await page.waitForTimeout(2500);
+
+>>>>>>> c6e9bfa9fdedd940d07279de17efdc2e2fb82ac3
     const products = await page.$$eval(SELECTORS.productCard, (cards, selectors) => {
       return cards.slice(0, 20).map((card) => {
         const nameEl = card.querySelector(selectors.productName);
